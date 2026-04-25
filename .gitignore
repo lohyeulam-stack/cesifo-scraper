@@ -1,0 +1,12 @@
+pdfs/
+md_files/
+output/
+covers/
+*.pdf
+*.png
+*.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
